@@ -1,0 +1,32 @@
+{
+  "name": "video-database",
+  "version": "1.0.0",
+  "description": "Search analyzed Instagram and TikTok videos, inspect Video DNA, and generate creator content with VideoDatabase.",
+  "author": {
+    "name": "VideoDatabase",
+    "url": "https://videodatabase.io"
+  },
+  "homepage": "https://videodatabase.io/mcp/install",
+  "repository": "https://github.com/landforce/video-db-2",
+  "license": "UNLICENSED",
+  "keywords": ["video", "instagram", "tiktok", "creator", "research", "mcp"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "VideoDatabase",
+    "shortDescription": "Find proven short-form videos and repeatable creative patterns.",
+    "longDescription": "Search VideoDatabase's analyzed Instagram and TikTok corpus, inspect Video DNA, submit missing videos, and generate hooks, ideas, scripts, and strategy from real creator evidence.",
+    "developerName": "VideoDatabase",
+    "category": "Research",
+    "capabilities": ["Search", "Research", "Write"],
+    "websiteURL": "https://videodatabase.io",
+    "privacyPolicyURL": "https://videodatabase.io/privacy",
+    "termsOfServiceURL": "https://videodatabase.io/terms",
+    "defaultPrompt": [
+      "Find five proven videos about my topic.",
+      "Break down this video's repeatable Video DNA.",
+      "Turn these references into three new hooks."
+    ],
+    "brandColor": "#1E1E1E"
+  },
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "videodatabase": {
+      "type": "http",
+      "url": "https://videodatabase.io/mcp"
+    }
+  }
+}
