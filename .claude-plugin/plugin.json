@@ -9,7 +9,15 @@
     "url": "https://videodatabase.io"
   },
   "homepage": "https://videodatabase.io/mcp/install",
+  "privacyPolicyUrl": "https://videodatabase.io/privacy#ai-integrations",
   "repository": "https://github.com/landforce/videodatabase-plugin",
   "license": "MIT",
-  "keywords": ["video", "instagram", "tiktok", "creator", "research", "hooks"]
+  "keywords": [
+    "video",
+    "instagram",
+    "tiktok",
+    "creator",
+    "research",
+    "hooks"
+  ]
 }
