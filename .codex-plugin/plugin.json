@@ -1,24 +1,37 @@
 {
   "name": "video-database",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Search analyzed Instagram and TikTok videos, inspect Video DNA, and generate creator content with VideoDatabase.",
   "author": {
     "name": "VideoDatabase",
+    "email": "hello@videodatabase.io",
     "url": "https://videodatabase.io"
   },
   "homepage": "https://videodatabase.io/mcp/install",
-  "repository": "https://github.com/landforce/video-db-2",
-  "license": "UNLICENSED",
-  "keywords": ["video", "instagram", "tiktok", "creator", "research", "mcp"],
+  "repository": "https://github.com/landforce/videodatabase-plugin",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "instagram",
+    "tiktok",
+    "creator",
+    "research",
+    "hooks"
+  ],
   "skills": "./skills/",
   "interface": {
     "displayName": "VideoDatabase",
-    "shortDescription": "Find proven short-form videos and repeatable creative patterns.",
-    "longDescription": "Search VideoDatabase's analyzed Instagram and TikTok corpus, inspect Video DNA, submit missing videos, and generate hooks, ideas, scripts, and strategy from real creator evidence.",
+    "shortDescription": "Short-form video research",
+    "longDescription": "VideoDatabase is a research library of analyzed Instagram and TikTok videos. Connect your VideoDatabase account to search proven short-form videos by subject, creator, format, or hook; read each video's transcript, hooks, outline, and repeatable Video DNA; submit a missing Instagram or TikTok link for analysis; and turn real references into hooks, video ideas, scripts, editing briefs, and strategy in your own creator voice. You can also save videos to swipefiles and follow creators and topics in your VideoDatabase library. Every result links to the VideoDatabase record and the original post.",
     "developerName": "VideoDatabase",
     "category": "Research",
-    "capabilities": ["Search", "Research", "Write"],
+    "capabilities": [
+      "Search",
+      "Research",
+      "Write"
+    ],
     "websiteURL": "https://videodatabase.io",
+    "supportURL": "https://videodatabase.io/mcp/install#support",
     "privacyPolicyURL": "https://videodatabase.io/privacy",
     "termsOfServiceURL": "https://videodatabase.io/terms",
     "defaultPrompt": [
@@ -26,7 +39,10 @@
       "Break down this video's repeatable Video DNA.",
       "Turn these references into three new hooks."
     ],
-    "brandColor": "#1E1E1E"
+    "brandColor": "#1E1E1E",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png"
   },
-  "mcpServers": "./.mcp.json"
+  "mcpServers": "./.mcp.json",
+  "onboardingSkill": "./skills/get-started/SKILL.md"
 }

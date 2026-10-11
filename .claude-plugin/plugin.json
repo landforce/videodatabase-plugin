@@ -1,0 +1,15 @@
+{
+  "name": "video-database",
+  "displayName": "VideoDatabase",
+  "version": "1.1.0",
+  "description": "Search analyzed Instagram and TikTok videos, inspect Video DNA, and generate creator content with VideoDatabase.",
+  "author": {
+    "name": "VideoDatabase",
+    "email": "hello@videodatabase.io",
+    "url": "https://videodatabase.io"
+  },
+  "homepage": "https://videodatabase.io/mcp/install",
+  "repository": "https://github.com/landforce/videodatabase-plugin",
+  "license": "MIT",
+  "keywords": ["video", "instagram", "tiktok", "creator", "research", "hooks"]
+}

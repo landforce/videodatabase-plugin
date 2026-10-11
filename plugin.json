@@ -1,0 +1,93 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video-database",
+  "version": "1.1.0",
+  "description": "Search analyzed Instagram and TikTok videos, inspect Video DNA, and generate creator content with VideoDatabase.",
+  "author": {
+    "name": "VideoDatabase",
+    "email": "hello@videodatabase.io",
+    "url": "https://videodatabase.io"
+  },
+  "homepage": "https://videodatabase.io/mcp/install",
+  "repository": "https://github.com/landforce/videodatabase-plugin",
+  "license": "MIT",
+  "keywords": ["video", "instagram", "tiktok", "creator", "research", "hooks"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "VideoDatabase",
+        "shortDescription": "Short-form video research",
+        "longDescription": "VideoDatabase is a research library of analyzed Instagram and TikTok videos. Connect your VideoDatabase account to search proven short-form videos by subject, creator, format, or hook; read each video's transcript, hooks, outline, and repeatable Video DNA; submit a missing Instagram or TikTok link for analysis; and turn real references into hooks, video ideas, scripts, editing briefs, and strategy in your own creator voice. You can also save videos to swipefiles and follow creators and topics in your VideoDatabase library. Every result links to the VideoDatabase record and the original post.",
+        "developerName": "VideoDatabase",
+        "category": "Research",
+        "capabilities": ["Search", "Research", "Write"],
+        "websiteURL": "https://videodatabase.io",
+        "supportURL": "https://videodatabase.io/mcp/install#support",
+        "privacyPolicyURL": "https://videodatabase.io/privacy",
+        "termsOfServiceURL": "https://videodatabase.io/terms",
+        "defaultPrompt": [
+          "Find five proven videos about my topic.",
+          "Break down this video's repeatable Video DNA.",
+          "Turn these references into three new hooks."
+        ],
+        "brandColor": "#1E1E1E",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Subject search returns analyzed videos with links.",
+              "prompt": "Use VideoDatabase to find five proven short-form videos about dentists and tell me why each one works.",
+              "tools_triggered": "search_videos",
+              "expected_behavior": "Calls search_videos with a concise query such as \"dentist\" and presents up to five videos, each with its [VDB] | [IG/TT] links and a short explanation grounded in the returned analysis."
+            },
+            {
+              "description": "Creator lookup lists that creator's analyzed videos.",
+              "prompt": "Show me the analyzed VideoDatabase videos from @tanglewooddentist on TikTok, sorted by views.",
+              "tools_triggered": "list_creator_videos",
+              "expected_behavior": "Calls list_creator_videos with creator_username \"tanglewooddentist\", platform tiktok and sort_by views, lists the returned videos with links, and explains that VideoDatabase holds curated high performers rather than every post."
+            },
+            {
+              "description": "A video URL resolves to its record and Video DNA.",
+              "prompt": "Break down the repeatable Video DNA of the top VideoDatabase result for \"morning routine\".",
+              "tools_triggered": "search_videos, get_video_dna",
+              "expected_behavior": "Searches for \"morning routine\", picks the top result, calls get_video_dna with its video_id, and explains the hook strategy, content type, and format with the video's links."
+            },
+            {
+              "description": "Hook generation grounded in a reference video.",
+              "prompt": "Find a strong personal finance video in VideoDatabase and write three new hooks inspired by it for my channel.",
+              "tools_triggered": "search_videos, generate_hooks",
+              "expected_behavior": "Searches for personal finance, chooses a result, calls generate_hooks with its video_id, and returns the generated hooks alongside the reference video's links."
+            },
+            {
+              "description": "Saving a requested video to a new swipefile.",
+              "prompt": "Search VideoDatabase for skincare myth videos and save the best one to a new swipefile called \"Skincare Hooks\".",
+              "tools_triggered": "search_videos, create_swipefile, save_video_to_swipefile",
+              "expected_behavior": "Searches for skincare myths, creates the \"Skincare Hooks\" swipefile, saves the chosen video to it, and confirms both actions with the video's links."
+            }
+          ],
+          "negative": [
+            {
+              "description": "General knowledge question unrelated to short-form video research.",
+              "prompt": "What is the capital of Australia?"
+            },
+            {
+              "description": "Request for a full download of the database, which the tools do not offer.",
+              "prompt": "Export every video and creator in VideoDatabase to a spreadsheet for me."
+            },
+            {
+              "description": "Request to publish to a social account, which VideoDatabase cannot do.",
+              "prompt": "Post this script to my TikTok account right now."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "First public release: video search, creator archives, Video DNA, analysis submission, creator content generation, and library tools."
+      }
+    }
+  }
+}
