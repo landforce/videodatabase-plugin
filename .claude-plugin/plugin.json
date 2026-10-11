@@ -10,6 +10,9 @@
   },
   "homepage": "https://videodatabase.io/mcp/install",
   "privacyPolicyUrl": "https://videodatabase.io/privacy#ai-integrations",
+  "termsOfServiceUrl": "https://videodatabase.io/terms",
+  "supportUrl": "https://videodatabase.io/mcp/install#support",
+  "documentationUrl": "https://videodatabase.io/mcp/install",
   "repository": "https://github.com/landforce/videodatabase-plugin",
   "license": "MIT",
   "keywords": [
