@@ -11,16 +11,27 @@
   "homepage": "https://videodatabase.io/mcp/install",
   "repository": "https://github.com/landforce/videodatabase-plugin",
   "license": "MIT",
-  "keywords": ["video", "instagram", "tiktok", "creator", "research", "hooks"],
+  "keywords": [
+    "video",
+    "instagram",
+    "tiktok",
+    "creator",
+    "research",
+    "hooks"
+  ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "VideoDatabase",
         "shortDescription": "Short-form video research",
-        "longDescription": "VideoDatabase is a research library of analyzed Instagram and TikTok videos. Connect your VideoDatabase account to search proven short-form videos by subject, creator, format, or hook; read each video's transcript, hooks, outline, and repeatable Video DNA; submit a missing Instagram or TikTok link for analysis; and turn real references into hooks, video ideas, scripts, editing briefs, and strategy in your own creator voice. You can also save videos to swipefiles and follow creators and topics in your VideoDatabase library. Every result links to the VideoDatabase record and the original post.",
+        "longDescription": "VideoDatabase is a research library of analyzed Instagram and TikTok videos. Connect your VideoDatabase account to search proven short-form videos by subject, creator, format, or hook; read each video's transcript, hooks, outline, and repeatable Video DNA; submit a missing Instagram or TikTok link for analysis; and turn real references into hooks, video ideas, scripts, editing briefs, and strategy in your own creator voice. Every result links to the VideoDatabase record and the original post.",
         "developerName": "VideoDatabase",
         "category": "Research",
-        "capabilities": ["Search", "Research", "Write"],
+        "capabilities": [
+          "Search",
+          "Research",
+          "Write"
+        ],
         "websiteURL": "https://videodatabase.io",
         "supportURL": "https://videodatabase.io/mcp/install#support",
         "privacyPolicyURL": "https://videodatabase.io/privacy",
@@ -63,10 +74,10 @@
               "expected_behavior": "Searches for personal finance, chooses a result, calls generate_hooks with its video_id, and returns the generated hooks alongside the reference video's links."
             },
             {
-              "description": "Saving a requested video to a new swipefile.",
-              "prompt": "Search VideoDatabase for skincare myth videos and save the best one to a new swipefile called \"Skincare Hooks\".",
-              "tools_triggered": "search_videos, create_swipefile, save_video_to_swipefile",
-              "expected_behavior": "Searches for skincare myths, creates the \"Skincare Hooks\" swipefile, saves the chosen video to it, and confirms both actions with the video's links."
+              "description": "Script writing grounded in a reference video.",
+              "prompt": "Find a strong morning routine video in VideoDatabase and write a 30-second script for my channel inspired by it.",
+              "tools_triggered": "search_videos, write_script",
+              "expected_behavior": "Searches for \"morning routine\", picks a result, calls write_script with its video_id and a brief for a 30-second script, and returns the script alongside the reference video's links."
             }
           ],
           "negative": [
@@ -86,7 +97,7 @@
         }
       },
       "publication": {
-        "release_notes": "First public release: video search, creator archives, Video DNA, analysis submission, creator content generation, and library tools."
+        "release_notes": "First public release: video search, creator archives, Video DNA, analysis submission, and creator content generation."
       }
     }
   }

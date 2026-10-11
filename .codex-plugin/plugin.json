@@ -22,7 +22,7 @@
   "interface": {
     "displayName": "VideoDatabase",
     "shortDescription": "Short-form video research",
-    "longDescription": "VideoDatabase is a research library of analyzed Instagram and TikTok videos. Connect your VideoDatabase account to search proven short-form videos by subject, creator, format, or hook; read each video's transcript, hooks, outline, and repeatable Video DNA; submit a missing Instagram or TikTok link for analysis; and turn real references into hooks, video ideas, scripts, editing briefs, and strategy in your own creator voice. You can also save videos to swipefiles and follow creators and topics in your VideoDatabase library. Every result links to the VideoDatabase record and the original post.",
+    "longDescription": "VideoDatabase is a research library of analyzed Instagram and TikTok videos. Connect your VideoDatabase account to search proven short-form videos by subject, creator, format, or hook; read each video's transcript, hooks, outline, and repeatable Video DNA; submit a missing Instagram or TikTok link for analysis; and turn real references into hooks, video ideas, scripts, editing briefs, and strategy in your own creator voice. Every result links to the VideoDatabase record and the original post.",
     "developerName": "VideoDatabase",
     "category": "Research",
     "capabilities": [

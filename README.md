@@ -27,10 +27,10 @@ The plugin runs no local code, hooks, or scripts. Every action is a call to the 
 | `check_video_analysis` | Check a queued analysis | No |
 | `generate_hooks`, `generate_video_ideas`, `write_script` | Creator content inspired by a reference video | No (generates text) |
 | `ask_strategy_bot` | Strategy answers grounded in VideoDatabase | No (generates text) |
-| `list_swipefiles`, `list_saved_videos`, `list_follows` | Read your library | No |
-| `create_swipefile`, `save_video_to_swipefile`, `save_search_to_swipefile`, `follow_entity` | Add to your library | Adds items; never deletes |
 
 Some tools need a VideoDatabase Pro or Strategist plan. A tool that isn't on your plan says so and the rest keep working.
+
+Connections made through Claude or ChatGPT sign-in can't view or change your saved library, delete videos, manage billing, or change account settings.
 
 ## Data and privacy
 
@@ -41,7 +41,7 @@ When a tool runs, the MCP server receives only that tool's inputs (for example a
 - "Find five proven videos about dentists and tell me why each one works."
 - "Break down the Video DNA of this TikTok: <link>"
 - "Write three hooks for my channel inspired by the best personal finance video you can find."
-- "Save the best skincare myth video to a new swipefile called Skincare Hooks."
+- "Write a 30-second script inspired by the best morning routine video you can find."
 
 ## Support
 

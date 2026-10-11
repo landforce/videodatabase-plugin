@@ -23,4 +23,4 @@ Use the VideoDatabase MCP tools as the source of record for analyzed short-form 
 
 - If a requested Instagram or TikTok URL is missing and the user wants it analyzed, submit it and report the queue state.
 - Use generation tools only when the user asks for hooks, ideas, scripts, or strategy.
-- Ask before saving, following, or making another account-level change unless the user explicitly requested that action.
+- Submitting a video adds it to the VideoDatabase catalog; do it only when the user asked to analyze that link.
