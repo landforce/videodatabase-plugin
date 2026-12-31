@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "video-database",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Search analyzed Instagram and TikTok videos, inspect Video DNA, and generate creator content with VideoDatabase.",
   "author": {
     "name": "VideoDatabase",
@@ -97,7 +97,7 @@
         }
       },
       "publication": {
-        "release_notes": "First public release: video search, creator archives, Video DNA, analysis submission, and creator content generation."
+        "release_notes": "Ready-made commands: what to make next, hooks working in your niche, creator recaps, your own week, and what is working for the accounts you follow."
       }
     }
   }

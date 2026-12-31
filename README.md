@@ -10,6 +10,12 @@ VideoDatabase is a research library of analyzed Instagram and TikTok videos. Thi
 - **Skills**:
   - `video-database`: how to search well, present results with their links, and when to use each tool.
   - `get-started`: a short first-run walkthrough.
+- **Ready-made commands** (type `/` and the name, or just ask):
+  - `what-to-make-next`: three to five ideas ranked for your account, each backed by real videos.
+  - `hooks-in-my-niche`: the openings working now, with fill-in versions.
+  - `recap-creator`: what a creator makes, what works for them, what to borrow.
+  - `my-week`: your last 7 days against the 7 before.
+  - `followed-accounts`: what is working for the accounts you follow.
 
 The plugin runs no local code, hooks, or scripts. Every action is a call to the VideoDatabase MCP server above.
 
@@ -22,15 +28,17 @@ The plugin runs no local code, hooks, or scripts. Every action is a call to the 
 | `resolve_video` | Turn a URL, ID, or description into a VideoDatabase video | No |
 | `get_video` | Transcript, hooks, outline, and classification for a video | No |
 | `get_video_dna` | Repeatable hook, content type, and format DNA | No |
+| `summarize_followed_accounts` | What is working across the accounts you follow | No |
+| `get_my_stats` | Your own accounts' numbers from VideoDatabase Analytics | No |
 | `generate_editing_brief` | Reusable Editing Brief for a video | No (generates text) |
 | `submit_video_for_analysis` | Queue a missing Instagram or TikTok URL for analysis | Adds the video to the catalog |
 | `check_video_analysis` | Check a queued analysis | No |
 | `generate_hooks`, `generate_video_ideas`, `write_script` | Creator content inspired by a reference video | No (generates text) |
 | `ask_strategy_bot` | Strategy answers grounded in VideoDatabase | No (generates text) |
 
-Some tools need a VideoDatabase Pro or Strategist plan. A tool that isn't on your plan says so and the rest keep working.
+Some tools need a paid VideoDatabase plan (Pro, or Strategist for teams and multiple accounts; both start with a 7-day free trial). A tool that isn't on your plan says so and the rest keep working.
 
-Connections made through Claude or ChatGPT sign-in can't view or change your saved library, delete videos, manage billing, or change account settings.
+Connections made through Claude or ChatGPT sign-in can read your saved library, follows, and your own account stats, and add to your library when you ask. They can't delete videos, manage billing, or change account settings.
 
 ## Data and privacy
 
