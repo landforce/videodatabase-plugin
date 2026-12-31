@@ -7,7 +7,7 @@ description: "Three to five video ideas ranked for the user's own account, each 
 
 Use the VideoDatabase tools.
 
-1. Call `get_my_stats` with days 90. Start from recent_best: the strongest of their newest 30 posts, which can be older than 90 days, and what they have in common. Note which formats, hooks and topics beat the account's usual numbers, and say how far back that evidence goes (recent_best.covers.since).
+1. Call `get_my_stats` with days 90. If it returns more than one account of the same person or brand, treat them as one: put the recent_best posts of all of them in one list, strongest first by times_usual, and count the same video posted on both platforms once. (If the accounts are clearly different people or brands, ask which one to plan for.) Those are the strongest of their newest 30 posts per account, which can be older than 90 days. Note which formats, hooks and topics beat the account's usual numbers, and say how far back that evidence goes (recent_best.covers.since).
 2. Call `summarize_followed_accounts` to see what is working for the accounts they follow.
 3. Settle the niche: the one the user named, else what their own posts are about. If neither tells you, ask one short question and stop there.
 4. Call `search_videos` for that niche, sorted by outlier_score, posted in the last 90 days. If results are thin, search a close subject.
@@ -17,5 +17,6 @@ Use the VideoDatabase tools.
 Rules:
 - Use only what the tools return. Never invent a video, a number or a quote.
 - Give every video its `[VDB] | [IG/TT]` links.
+- A good idea works on Instagram and TikTok alike. Give one set of ideas and patterns; never split or label them by platform.
 - Keep it short enough to read in a minute, in plain words.
 - If a tool returns nothing or says it is not on the plan, say so in one line and carry on with the rest.
