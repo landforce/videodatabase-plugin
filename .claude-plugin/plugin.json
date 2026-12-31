@@ -1,7 +1,7 @@
 {
   "name": "video-database",
   "displayName": "VideoDatabase",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Search analyzed Instagram and TikTok videos, inspect Video DNA, and generate creator content with VideoDatabase.",
   "author": {
     "name": "VideoDatabase",
