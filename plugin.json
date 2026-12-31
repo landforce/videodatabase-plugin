@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "video-database",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Search analyzed Instagram and TikTok videos, inspect Video DNA, and generate creator content with VideoDatabase.",
   "author": {
     "name": "VideoDatabase",
