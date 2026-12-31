@@ -7,7 +7,7 @@ description: "Three to five video ideas ranked for the user's own account, each 
 
 Use the VideoDatabase tools.
 
-1. Call `get_my_stats` with days 90. Note what the best posts have in common, and which formats and topics beat the account's usual numbers.
+1. Call `get_my_stats` with days 90. Start from recent_best: the strongest of their newest 30 posts, which can be older than 90 days, and what they have in common. Note which formats, hooks and topics beat the account's usual numbers, and say how far back that evidence goes (recent_best.covers.since).
 2. Call `summarize_followed_accounts` to see what is working for the accounts they follow.
 3. Settle the niche: the one the user named, else what their own posts are about. If neither tells you, ask one short question and stop there.
 4. Call `search_videos` for that niche, sorted by outlier_score, posted in the last 90 days. If results are thin, search a close subject.
